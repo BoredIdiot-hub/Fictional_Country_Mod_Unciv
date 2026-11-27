@@ -28,7 +28,7 @@
 		"afterPeace": "Peace is the creed of equality.",
 		"tradeRequest": "We hope this offer of ours will be worthwhile to you.",
 
-		"outerColor": [255, 255, 255],
+		"outerColor": [171, 140, 16],
 		"innerColor": [171, 140, 16],
 		"uniqueName": "Al Madrassa o al Papuli",
     	"uniques": ["[+40]% construction time for [All] improvements", "[-100]% unhappiness from the number of cities", "[-50]% Unhappiness from [Population] [in all cities]", "[+20]% [Science] [in all cities]", "[+15]% [Culture] [in all cities]", "[-30]% [Gold] from every [Improvement]", "[-40]% maintenance on road & railroads", "[+25]% Strength", "Starts with [Printing Press]"],
