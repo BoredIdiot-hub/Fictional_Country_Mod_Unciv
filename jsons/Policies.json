@@ -1,7 +1,7 @@
 [
     {
-        "name": "The Constitution",
-        "era": "classical era",
+        "name": "Karpora e Lekez",
+        "era": "Classical era",
         "uniques": [
             "Only available <for [Madrassa Republic] Civilizations>",
             "[+10]% [Culture] [in all cities]"
@@ -11,7 +11,9 @@
               "name": "Intellectual State",
               "row": 1,
               "column": 2,
-              "uniques": []
+              "uniques": [
+                  "[+2 Science] [in all cities]"
+              ]
             },
             {
               "name": "People as the State",
@@ -23,7 +25,7 @@
               ]
             },
             {
-              "name": "Secularism",
+              "name": "Anti-Dogmatism",
               "row": 2,
               "column": 1,
               "requires": ["Intellectual State"]
@@ -71,13 +73,13 @@
               "name": "Intellectual humility",
               "row": 3,
               "column": 1,
-              "requires": ["Secularism", "Universal education"]
+              "requires": ["Anti-Dogmatism", "Universal education"]
             },
             {
               "name": "Independent Judiciary",
               "row": 3,
               "column": 2,
-              "requires": ["Secularism", "Universal education"],
+              "requires": ["Anti-Dogmatism", "Universal education"],
               "uniques": [
                 "[-35]% Unhappiness from [Population] [in all cities]",
                 "City-State Influence recovers at twice the normal rate"
@@ -110,7 +112,7 @@
               ]
             },
             {
-              "name": "The Constitution complete",
+              "name": "Karpora e Lekez complete",
               "uniques": [
                 "[+20]% [Culture] [in all cities]",
                 "[+25]% [Science] [in all cities]",
