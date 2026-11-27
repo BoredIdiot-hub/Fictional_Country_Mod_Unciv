@@ -1,4 +1,6 @@
 {
-    "minimalCityDistance": 0,
-    "minimalCityDistanceOnDifferentContinents": 0
+    "constants": {
+        "minimalCityDistance": 0,
+        "minimalCityDistanceOnDifferentContinents": 0
+    }
 }
