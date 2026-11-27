@@ -1,7 +1,6 @@
 [
     {
         "name": "Karpora e Lekez",
-        "era": "Classical era",
         "uniques": [
             "Only available <for [Madrassa Republic] Civilizations>",
             "[+10]% [Culture] [in all cities]"
@@ -37,7 +36,7 @@
               "requires": ["Intellectual State"],
               "uniques": [
                 "[+15]% [Science] [in all cities] <if [Library] is constructed>",
-                "[+1] [Culture] [in all cities]"
+                "[+1 Culture] [in all cities]"
               ]
             },
             {
