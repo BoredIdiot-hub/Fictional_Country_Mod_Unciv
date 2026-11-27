@@ -1,17 +1,17 @@
 [
-	{
-		"name": "Al Hendesigah",
-		"replaces": "Palace",
-		"uniqueTo": "Madrassa Republic",
+  {
+	"name": "Al Hendesigah",
+	"replaces": "Palace",
+	"uniqueTo": "Madrassa Republic",
     "isNationalWonder": true,
     "production": 3,
-		"science": 3,
-		"gold": 3,
-		"culture": 4,
-		"cityStrength": 4,
-		"cost": 0,
-		"uniques": ["Indicates the capital city"]
-	},
+	"science": 3,
+	"gold": 3,
+	"culture": 4,
+	"cityStrength": 4,
+	"cost": 0,
+	"uniques": ["Indicates the capital city"]
+  },
   {
     "name": "Paper Mill",
     "uniqueTo": "Madrassa Republic",
@@ -21,20 +21,20 @@
     "uniques": ["[+1 Production] from [Forest] tiles [in this city]"],
     "requiredTech": "Printing Press"
   },
-	{
-		"name": "Sinshagah",
-		"replaces": "Library",
-		"uniqueTo": "Madrassa Republic",
+  {
+	"name": "Sinshagah",
+	"replaces": "Library",
+	"uniqueTo": "Madrassa Republic",
     "requiredBuilding": "Paper Mill",
-		"cost": 200,
-		"hurryCostModifier": 400,
-		"science": 5,
+	"cost": 200,
+	"hurryCostModifier": 400,
+	"science": 5,
     "culture": 4,
     "maintenance": 3,
     "happiness": 10,
-		"uniques": ["[+2 Science] per [1] population [in this city]", "[+2 Science] from [Wheat] tiles [in this city]"],
-		"requiredTech": "Writing"
-	},
+	"uniques": ["[+2 Science] per [1] population [in this city]", "[+2 Science] from [Wheat] tiles [in this city]"],
+	"requiredTech": "Writing"
+  },
   {
     "name": "Sinsha Tadbiirkari",
     "uniqueTo": "Madrassa Republic",
@@ -74,7 +74,7 @@
     "uniqueTo": "Madrassa Republic",
     "cost": 1000,
     "hurryCostModifier": 300,
-    "uniques": ["Only available <if [Irrigation Project] is constructed in [all] cities>", "Limited to [4] per Civilization", "Must be on [River]"],
+    "uniques": ["Only available <if [Irrigation Project] is constructed in all [All] cities>", "Limited to [4] per Civilization", "Must be on [River]"],
     "requiredTech": "Physics"
   },
   {
@@ -82,8 +82,8 @@
     "uniqueTo": "Madrassa Republic",
     "replaces": "Public School",
     "maintenance": 0,
-		"hurryCostModifier": 0,
-		"uniques": ["[+1 Science] per [2] population [in this city]"],
+	"hurryCostModifier": 0,
+	"uniques": ["[+1 Science] per [2] population [in this city]"],
     "requiredTech": "Education"
   }
 ]
