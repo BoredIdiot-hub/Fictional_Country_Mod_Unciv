@@ -1,0 +1,60 @@
+[
+	{
+		"name": "Madrassa Republic",
+		"leaderName": "Chancellor",
+		"adjective": ["Madrassan"],
+		"startBias": ["Plains", "River"],
+		"preferredVictoryType": "Neutral",
+    "favoredReligion": "Civisism",
+		
+		"startIntroPart1": "Republic and Democracy of the Madrassa of the People.",
+		"startIntroPart2": "The Madrassa Republic is a radically progressive fictional republic that will be founded in the year 1450. Its alternate history begins when a few Islamic golden age scholars start studying Roman empire, republic, history, and Latin rather than Greek subjects. After more than 5 centuries of being in hiding from persecution, their ideals mirror and go further than even the enlightenment ideals by the 14th century. In the wake of Timur's destruction in India, they establish their republics; consolidating to form the Madrassa Republic based on equality and right to knowledge for all in 1450.",
+		
+		"declaringWar": "War is merely the failure of diplomacy.",
+		"attacked": "War is merely the failure of diplomacy.",
+		"defeated": "Our strength is the people who believed in us; the Republic will live on in them.",
+		"introduction": "Al Respubilika o Demokrasiya e al Madrassa e Papuli greets you.",
+		
+		"neutralHello": "How are you doing?",
+		"neutralLetsHearIt": ["Go on.","What do you say?","You may begin."],
+		"neutralNo": ["We decline.","The people refuse."],
+		"neutralYes": ["Very good.","Of course, yes."],
+
+		"hateHello": "What do you want now?",
+		"hateLetsHearIt": ["What do you say?","Go on."],
+		"hateNo": ["We decline.","The people refuse."],
+		"hateYes": ["That is fine.","Very well."],
+		
+		"afterPeace": "Peace is the creed of equality.",
+		"tradeRequest": "We hope this offer of ours will be worthwhile to you.",
+
+		"outerColor": [237, 194, 16],
+		"innerColor": [255, 255, 255],
+		"uniqueName": "Al Madrassa o al Papuli",
+    "uniques": ["[+40]% construction time for [All] improvements", "[-100]% unhappiness from the number of cities", "[-50]% Unhappiness from [Population] [in all cities]", "[+20]% [Science] [in all cities]", "[+15]% [Culture] [in all cities]", "[-30]% [Gold] from every [Improvement]", "[-40]% maintenance on road & railroads", "[+15]% Strength for [{Military} {Land}] units", "Start with [Printing Press]"],
+		"cities": [
+			"Indusopolis",
+			"Thatta",
+			"Multan",
+			"Lahore",
+			"Sehwan",
+      "Baghban",
+      "Bukkur",
+			"Sibi",
+      "Orienopolis",
+      "Uch",
+			"Mankera",
+			"Bhera",
+      "Habopolis",
+      "Gedrosopolis",
+      "Siyalkot",
+			"Depalpur",
+      "Bagram",
+      "Shalkot",
+      "Srinagar",
+      "Pharwala",
+      "Gilgit",
+      "Sawat"
+		]
+	}
+]
