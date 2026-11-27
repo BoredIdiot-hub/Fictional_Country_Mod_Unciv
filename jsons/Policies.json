@@ -4,7 +4,8 @@
         "era": "Classical era",
         "uniques": [
             "Only available <for [Madrassa Republic] Civilizations>",
-            "[+10]% [Culture] [in all cities]"
+            "[+10]% [Culture] [in all cities]",
+            "[10] free [Settler] units appear"
         ],
         "policies": [
             {
