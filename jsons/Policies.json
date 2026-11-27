@@ -1,0 +1,121 @@
+{
+    "name": "The Constitution",
+    "era": "classical era",
+    "uniques": [
+        "Only available <for [Madrassa Republic] Civilizations>",
+        "[+10]% [Culture] [in all cities]"
+    ],
+    "policies": [
+        {
+          "name": "Intellectual State",
+          "row": 1,
+          "column": 2,
+          "uniques": []
+        },
+        {
+          "name": "People as the State",
+          "row": 1,
+          "column": 4,
+          "uniques": [
+            "[+2 Happiness] [in all cities]",
+            "[+10]% [Production] [in all cities]"
+          ]
+        },
+        {
+          "name": "Secularism",
+          "row": 2,
+          "column": 1,
+          "requires": ["Intellectual State"]
+        },
+        {
+          "name": "Universal education",
+          "row": 2,
+          "column": 2,
+          "requires": ["Intellectual State"],
+          "uniques": [
+            "[+15]% [Science] [in all cities] <if [Library] is constructed>",
+            "[+1] [Culture] [in all cities]"
+          ]
+        },
+        {
+          "name": "Universal rights",
+          "row": 2,
+          "column": 3,
+          "requires": ["Intellectual State", "People as the State"],
+          "uniques": [
+            "[+10]% [Happiness] [in all cities]",
+            "[+3]% [Culture] [in all cities]"
+          ]
+        },
+        {
+          "name": "Republicanism",
+          "row": 2,
+          "column": 4,
+          "requires": ["Intellectual State", "People as the State"],
+          "uniques": [
+            "[+5]% [Production] [in all cities]"
+          ]
+        },
+        {
+          "name": "Democracy and the Comun system",
+          "row": 2,
+          "column": 5,
+          "requires": ["People as the State"],
+          "uniques": [
+            "[+2 Food] from every [Farm]",
+            "[+5]% [Production] from every [Improvement]"
+          ]
+        },
+        {
+          "name": "Intellectual humility",
+          "row": 3,
+          "column": 1,
+          "requires": ["Secularism", "Universal education"]
+        },
+        {
+          "name": "Independent Judiciary",
+          "row": 3,
+          "column": 2,
+          "requires": ["Secularism", "Universal education"],
+          "uniques": [
+            "[-35]% Unhappiness from [Population] [in all cities]",
+            "City-State Influence recovers at twice the normal rate"
+          ]
+        },
+        {
+          "name": "Checks and Balances",
+          "row": 3,
+          "column": 4,
+          "requires": ["Universal rights", "Republicanism", "Democracy and the Comun system"]
+        },
+        {
+          "name": "Karpora e Legashi",
+          "row": 3,
+          "column": 5,
+          "requires": ["Republicanism", "Democracy and the Comun system"],
+          "uniques": [
+            "[-45]% Culture cost of adopting new Policies",
+            "[1] Free Social Policies",
+            "[+10]% [Culture] [in all cities]"
+          ]
+        },
+        {
+          "name": "Nodis Sivita federalism",
+          "row": 4,
+          "column": 4,
+          "requires": ["Independent Judiciary", "Checks and Balances", "Karpora e Legashi"],
+          "uniques": [
+            "[+25]% Strength for cities"
+          ]
+        },
+        {
+          "name": "The Constitution complete",
+          "uniques": [
+            "[+20]% [Culture] [in all cities]",
+            "[+25]% [Science] [in all cities]",
+            "[+200]% [Strategic] resource production",
+            "[+100]% Great Person generation [in all cities]"
+          ]
+        }
+    ]
+}

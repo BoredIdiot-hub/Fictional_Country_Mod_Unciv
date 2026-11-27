@@ -1,0 +1,89 @@
+[
+	{
+		"name": "Al Hendesigah",
+		"replaces": "Palace",
+		"uniqueTo": "Madrassa Republic",
+    "isNationalWonder": true,
+    "production": 3,
+		"science": 3,
+		"gold": 3,
+		"culture": 4,
+		"cityStrength": 4,
+		"cost": 0,
+		"uniques": ["Indicates the capital city"]
+	},
+  {
+    "name": "Paper Mill",
+    "uniqueTo": "Madrassa Republic",
+    "cost": 200,
+    "maintenance": 1,
+    "production": 2,
+    "uniques": ["[+1 Production] from [Forest] tiles [in this city]"],
+    "requiredTech": "Printing Press"
+  },
+	{
+		"name": "Sinshagah",
+		"replaces": "Library",
+		"uniqueTo": "Madrassa Republic",
+    "requiredBuilding": "Paper Mill",
+		"cost": 200,
+		"hurryCostModifier": 400,
+		"science": 5,
+    "culture": 4,
+    "maintenance": 3,
+    "happiness": 10,
+		"uniques": ["[+2 Science] per [1] population [in this city]", "[+2 Science] from [Wheat] tiles [in this city]"],
+		"requiredTech": "Writing"
+	},
+  {
+    "name": "Sinsha Tadbiirkari",
+    "uniqueTo": "Madrassa Republic",
+    "isNationalWonder": true,
+    "science": 18,
+    "culture": 12,
+    "cost": 750,
+    "hurryCostModifier": 200,
+    "uniques": ["[-25]% construction time for [All] improvements", "[-25]% Unhappiness from [Population] [in all non-occupied cities]", "[+3 Happiness] [in all cities]", "Only available <if [Sinshagah] is constructed in all [non-[Puppeted]] cities>"]
+  },
+  {
+    "name": "Judiciary",
+    "uniqueTo": "Madrassa Republic",
+    "replaces": "Courthouse",
+    "happiness": 2,
+    "uniques": ["Removes extra unhappiness from annexed cities"],
+    "requiredTech": "Mathematics"
+  },
+  {
+    "name": "Magistracy",
+    "uniqueTo": "Madrassa Republic",
+    "isNationalWonder": true,
+    "cost": 100,
+    "uniques": ["Only available <if [Judiciary] is constructed in all [non-[Puppeted]] cities>", "[+3 Happiness] [in all cities]", "[-100]% unhappiness from the number of cities"]
+  },
+  {
+    "name": "Irrigation Project",
+    "uniqueTo": "Madrassa Republic",
+    "cost": 500,
+    "hurryCostModifier": 200,
+    "maintenance": 2,
+    "uniques": ["[25]% Food is carried over after population increases [in this city]", "[+2 Production, +4 Food] from [Farm] tiles [in this city]", "[+2 Production] from [Plantation] tiles [in this city]"],
+    "requiredTech": "Civil Service"
+  },
+  {
+    "name": "Great Dam",
+    "uniqueTo": "Madrassa Republic",
+    "cost": 1000,
+    "hurryCostModifier": 300,
+    "uniques": ["Only available <if [Irrigation Project] is constructed in [all] cities>", "Limited to [4] per Civilization", "Must be on [River]"],
+    "requiredTech": "Physics"
+  },
+  {
+    "name": "School",
+    "uniqueTo": "Madrassa Republic",
+    "replaces": "Public School",
+    "maintenance": 0,
+		"hurryCostModifier": 0,
+		"uniques": ["[+1 Science] per [2] population [in this city]"],
+    "requiredTech": "Education"
+  }
+]
