@@ -43,7 +43,7 @@
     "culture": 12,
     "cost": 750,
     "hurryCostModifier": 200,
-    "uniques": ["[-25]% construction time for [All] improvements", "[-25]% Unhappiness from [Population] [in all non-occupied cities]", "[+3 Happiness] [in all cities]", "Only available <if [Sinshagah] is constructed in all [non-[Puppeted]] cities>"]
+    "uniques": ["[-25]% construction time for [All] improvements", "[-25]% Unhappiness from [Population] [in all non-occupied cities]", "[+3 Happiness] [in all cities]", "Only available <if [Sinshagah] is constructed in all [non-[Puppeted]] cities>", "Can only be built <in [Capital] cities>"]
   },
   {
     "name": "Judiciary",
@@ -58,7 +58,7 @@
     "uniqueTo": "Madrassa Republic",
     "isNationalWonder": true,
     "cost": 100,
-    "uniques": ["Only available <if [Judiciary] is constructed in all [non-[Puppeted]] cities>", "[+3 Happiness] [in all cities]", "[-100]% unhappiness from the number of cities"]
+    "uniques": ["Only available <if [Judiciary] is constructed in all [non-[Puppeted]] cities>", "[+3 Happiness] [in all cities]", "[-100]% unhappiness from the number of cities", "Can only be built <in [Capital] cities>"]
   },
   {
     "name": "Irrigation Project",
