@@ -8,7 +8,7 @@
     	"favoredReligion": "Civisism",
 		
 		"startIntroPart1": "Republic and Democracy of the Madrassa of the People.",
-		"startIntroPart2": "The Madrassa Republic is a radically progressive fictional republic that will be founded in the year 1450. Its alternate history begins when a few Islamic golden age scholars start studying Roman empire, republic, history, and Latin rather than Greek subjects. After more than 5 centuries of being in hiding from persecution, their ideals mirror and go further than even the enlightenment ideals by the 14th century. In the wake of Timur's destruction in India, they establish their republics; consolidating to form the Madrassa Republic based on equality and right to knowledge for all in 1450.",
+		"startIntroPart2": "The Madrassa Republic is a radically progressive fictional republic that will be founded in the year 1450. Its alternate history begins when a few Islamic golden age scholars start studying Roman empire, republic, history, and Latin rather than Greek subjects. After more than 5 centuries of being in hiding from persecution, their ideals mirror and go further than even the enlightenment ideals by the 14th century. In the wake of Timur's destruction in India, they establish their republics; consolidating to form the Madrassa Republic based on equality and right to knowledge for all.",
 		
 		"declaringWar": "War is merely the failure of diplomacy.",
 		"attacked": "War is merely the failure of diplomacy.",
@@ -26,12 +26,12 @@
 		"hateYes": ["That is fine.","Very well."],
 		
 		"afterPeace": "Peace is the creed of equality.",
-		"tradeRequest": "We hope this offer of ours will be worthwhile to you.",
+		"tradeRequest": "We hope this offer of ours will be interesting to you.",
 
 		"outerColor": [255, 255, 255],
 		"innerColor": [171, 140, 16],
 		"uniqueName": "Al Madrassa o al Papuli",
-    	"uniques": ["[+40]% construction time for [All] improvements", "[-100]% unhappiness from the number of cities", "[-50]% Unhappiness from [Population] [in all cities]", "[+20]% [Science] [in all cities]", "[+15]% [Culture] [in all cities]", "[-30]% [Gold] from every [Improvement]", "[-40]% maintenance on road & railroads", "Starts with [Printing Press]"],
+    	"uniques": ["[+40]% construction time for [All] improvements", "[-60]% unhappiness from the number of cities", "[-50]% Unhappiness from [Population] [in all cities]", "[+20]% [Science] [in all cities]", "[+15]% [Culture] [in all cities]", "[-40]% [Gold] from every [Improvement]", "[-40]% maintenance on road & railroads", "Starts with [Printing Press]"],
 		"cities": [
 			"Indusopolis",
 			"Thatta",
