@@ -66,6 +66,7 @@
   {
     "name": "Canal works",
     "uniqueTo": "Madrassa Republic",
+	"replaces": "Adqueduct",
     "cost": 500,
     "hurryCostModifier": 200,
     "maintenance": 5,
