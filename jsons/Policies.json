@@ -4,9 +4,7 @@
         "era": "Classical era",
         "uniques": [
             "Only available <for [Madrassa Republic] Civilizations>",
-            "[+10]% [Culture] [in all cities]",
-            "[20] free [Settler] units appear",
-            "[5] free [Warrior] units appear"
+            "[+10]% [Culture] [in all cities]"
         ],
         "policies": [
             {
@@ -67,7 +65,7 @@
               "column": 5,
               "requires": ["People as the State"],
               "uniques": [
-                "[+2 Food] from every [Farm]",
+                "[+1 Food] from every [Farm]",
                 "[+5]% [Production] from every [Improvement]"
               ]
             },
@@ -75,7 +73,10 @@
               "name": "Intellectual humility",
               "row": 3,
               "column": 1,
-              "requires": ["Anti-Dogmatism", "Universal education"]
+              "requires": ["Anti-Dogmatism", "Universal education"],
+              "uniques": [
+                  "[+2 Culture] from every [National Wonder]"
+              ]
             },
             {
               "name": "Independent Judiciary",
@@ -99,9 +100,9 @@
               "column": 5,
               "requires": ["Republicanism", "Democracy and the Comun system"],
               "uniques": [
-                "[-45]% Culture cost of adopting new Policies",
+                "[-50]% Culture cost of adopting new Policies",
                 "[1] Free Social Policies",
-                "[+10]% [Culture] [in all cities]"
+                "[+20]% [Culture] [in all cities]"
               ]
             },
             {
@@ -116,8 +117,8 @@
             {
               "name": "Karpora e Lekez Complete",
               "uniques": [
-                "[+20]% [Culture] [in all cities]",
-                "[+25]% [Science] [in all cities]",
+                "[+35]% [Culture] [in all cities]",
+                "[+15]% [Science] [in all cities]",
                 "[+200]% [Strategic] resource production",
                 "[+100]% Great Person generation [in all cities]"
               ]
