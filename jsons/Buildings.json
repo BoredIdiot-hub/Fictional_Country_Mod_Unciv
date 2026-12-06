@@ -27,12 +27,12 @@
 	"uniqueTo": "Madrassa Republic",
     "requiredBuilding": "Paper Mill",
 	"cost": 200,
-	"hurryCostModifier": 400,
+	"hurryCostModifier": 200,
 	"science": 5,
     "culture": 4,
     "maintenance": 3,
     "happiness": 10,
-	"uniques": ["[+2 Science] per [1] population [in this city]", "[+2 Science] from [Wheat] tiles [in this city]"],
+	"uniques": ["[+2 Science] per [1] population [in this city]", "[+10]% [Science] from every [Science] <in this city>", "Can only be built <if [Sinsha Tadbiirkari] is constructed in all [Capital] cities>"],
 	"requiredTech": "Writing"
   },
   {
@@ -41,9 +41,10 @@
     "isNationalWonder": true,
     "science": 18,
     "culture": 12,
-    "cost": 750,
+    "cost": 1,
     "hurryCostModifier": 200,
-    "uniques": ["[-25]% construction time for [All] improvements", "[-25]% Unhappiness from [Population] [in all non-occupied cities]", "[+3 Happiness] [in all cities]", "Only available <if [Sinshagah] is constructed in all [non-[Puppeted]] cities>", "Can only be built <in [Capital] cities>"]
+    "uniques": ["[-15]% construction time for [All] improvements", "[+3 Happiness] [in all cities]", "Can only be built <in [Capital] cities>"],
+	"quote": "Passed as one of the first legislations of the Madrassa Republic in 1450, the Sinsha Tadbiirkari is basically Wikipedia but in the 15th century; maintained by contributors with version control and regular updating, it was built to make sure every area had accurate and complete information."
   },
   {
     "name": "Judiciary",
@@ -57,16 +58,18 @@
     "name": "Magistracy",
     "uniqueTo": "Madrassa Republic",
     "isNationalWonder": true,
+	"culture": 10,
     "cost": 100,
-    "uniques": ["Only available <if [Judiciary] is constructed in all [non-[Puppeted]] cities>", "[+3 Happiness] [in all cities]", "[-100]% unhappiness from the number of cities", "Can only be built <in [Capital] cities>"]
+    "uniques": ["Only available <if [Judiciary] is constructed in all [non-[Puppeted]] cities>", "[+3 Happiness] [in all cities]", "[-70]% Unhappiness from [Population] [in this city]", "Can only be built <in [Capital] cities>"],
+	"quote": "The Highest court in the Madrassa Republic, the Magistracy consists of 15 High Magistrates appointed by the Karpora e Legashi for 25 year terms and who have the power to turn down Chancellor orders after trial, compel discolsure, and uphold the Constitution."
   },
   {
-    "name": "Irrigation Project",
+    "name": "Canal works",
     "uniqueTo": "Madrassa Republic",
     "cost": 500,
     "hurryCostModifier": 200,
     "maintenance": 2,
-    "uniques": ["[25]% Food is carried over after population increases [in this city]", "[+2 Production, +4 Food] from [Farm] tiles [in this city]", "[+2 Production] from [Plantation] tiles [in this city]"],
+    "uniques": ["[65]% Food is carried over after population increases [in this city]", "[+2 Production, +2 Food] from [Farm] tiles [in this city]", "[+2 Production] from [Plantation] tiles [in this city]", "Provides 1 extra copy of each improved luxury resource near this City"],
     "requiredTech": "Civil Service"
   },
   {
@@ -74,7 +77,7 @@
     "uniqueTo": "Madrassa Republic",
     "cost": 1000,
     "hurryCostModifier": 300,
-    "uniques": ["Only available <if [Irrigation Project] is constructed in all [All] cities>", "Limited to [4] per Civilization", "Must be on [River]"],
+    "uniques": ["Only available <if [Water Projects Act] is constructed in all [Capital] cities>", "Limited to [4] per Civilization", "Must be on [River]", "[+10 Production, +2 Food] [in this city]"],
     "requiredTech": "Physics"
   },
   {
@@ -83,7 +86,26 @@
     "replaces": "Public School",
     "maintenance": 0,
 	"hurryCostModifier": 0,
-	"uniques": ["[+1 Science] per [2] population [in this city]"],
+	"uniques": ["[+1 Science, +2 Culture] per [2] population [in this city]"],
     "requiredTech": "Education"
+  },
+  {
+	  "name": "University of Sehwan",
+	  "uniqueTo": "Madrassa Republic",
+	  "replaces": "Oxford University",
+	  "isNationalWonder": true,
+	  "cost": 100,
+	  "science": 3,
+	  "culture": 3,
+	  "uniques": ["[-10]% Culture cost of adopting new Policies"],
+	  "requiredTech": "Education",
+	  "quote": "The first ever university of the Fedezha e Papuli, founded in 1408. It is one of the most prestigious universities in the Madrassa Republic famous for History, Language, and the Humanities."
+  },
+  {
+	  "name": "Water Projects Act",
+	  "uniqueTo": "Madrassa Republic",
+	  "isNationalWonder": true,
+	  "cost": 1,
+	  "requiredTech": "Physics"
   }
 ]
